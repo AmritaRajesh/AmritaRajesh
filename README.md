@@ -11,7 +11,7 @@ I craft beautiful, responsive UIs that delight users and drive engagement. With 
 | Frontend                     | Backend & Databases        | Tools & Workflow           |
 | ---------------------------- | -------------------------- | -------------------------- |
 | HTML · CSS · TailwindCSS     | Python · C# · Java · SQL   | VS Code· Responsive Design |
-| JavaScript · Flutter         | PHP (CinemaSnap project)   | · Git                      |
+| JavaScript · Flutter         | PHP (CinemaSnap project)   | Git                        |
 
 ---
 
